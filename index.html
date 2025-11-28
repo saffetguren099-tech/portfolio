@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffet Güren | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: '#0a192f',
+                        lightnavy: '#112240',
+                        teal: '#64ffda',
+                        slate: '#8892b0',
+                        lightslate: '#a8b2d1',
+                        white: '#e6f1ff',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0a192f; color: #8892b0; }
+        .glass-card {
+            background: rgba(17, 34, 64, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(100, 255, 218, 0.1);
+        }
+        .text-glow:hover { text-shadow: 0 0 10px rgba(100, 255, 218, 0.5); }
+    </style>
+</head>
+<body class="antialiased selection:bg-teal selection:text-navy">
+
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-navy/90 backdrop-blur-sm border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-teal font-bold text-2xl tracking-tighter">SG.</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-teal transition-colors"><span class="text-teal">01.</span> About</a>
+                <a href="#experience" class="hover:text-teal transition-colors"><span class="text-teal">02.</span> Experience</a>
+                <a href="#projects" class="hover:text-teal transition-colors"><span class="text-teal">03.</span> Projects</a>
+                <a href="#contact" class="hover:text-teal transition-colors"><span class="text-teal">04.</span> Contact</a>
+            </div>
+            <a href="Saffet_Guren_CV.pdf" class="hidden md:block px-4 py-2 border border-teal text-teal rounded hover:bg-teal/10 transition-colors text-sm font-medium">Resume</a>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 pt-32 pb-20">
+        
+        <section class="min-h-[80vh] flex flex-col justify-center animate-fade-in-up">
+            <p class="text-teal font-medium mb-5">Hi, my name is</p>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-4">Saffet Güren.</h1>
+            <h2 class="text-4xl md:text-6xl font-bold text-slate mb-8">I combine Finance & Technology.</h2>
+            <p class="max-w-xl text-lg leading-relaxed mb-10">
+                I am a Public Finance student from Turkey. I use insights from my family's olive business and modern web skills to solve practical problems.
+            </p>
+            <div>
+                <a href="#projects" class="px-8 py-4 border border-teal text-teal rounded hover:bg-teal/10 transition-colors font-semibold">Check out my work</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-24">
+            <div class="flex items-center mb-10">
+                <span class="text-2xl font-bold text-white mr-4"><span class="text-teal font-mono text-xl mr-2">01.</span>About Me</span>
+                <div class="h-[1px] bg-white/20 flex-grow max-w-xs"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="md:col-span-2 text-lightslate text-lg leading-relaxed">
+                    <p class="mb-5">
+                        Hello! I'm Saffet, a student at <span class="text-teal">Izmir Katip Celebi University</span> studying Public Finance. My journey began in Edremit, where I grew up working in my family's business, <span class="text-teal">Guren Zeytincilik</span>.
+                    </p>
+                    <p class="mb-5">
+                        I realized that modern businesses need digital tools. This drove me to learn <span class="text-teal">Web Development</span> alongside my finance studies. I don't just work with numbers; I build tools to understand them.
+                    </p>
+                    <p class="mb-5">
+                        When I'm not studying or coding, you can find me leading student organizations, debating in championships, or freediving in the Aegean Sea.
+                    </p>
+                    <ul class="grid grid-cols-2 gap-2 text-sm font-mono mt-5">
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Public Finance</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> HTML & CSS</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Leadership</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> JavaScript</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Management</li>
+                        <li class="flex items-center"><i class="fas fa-caret-right text-teal mr-2"></i> Debate</li>
+                    </ul>
+                </div>
+                <div class="relative group">
+                    <div class="relative z-10 w-full h-80 bg-lightnavy rounded hover:bg-transparent transition-all duration-300 border-2 border-teal flex items-center justify-center overflow-hidden">
+                        <i class="fas fa-user text-6xl text-teal/50"></i>
+                    </div>
+                    <div class="absolute top-4 left-4 w-full h-80 border-2 border-teal rounded -z-10 transition-all duration-300 group-hover:top-2 group-hover:left-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="py-24 max-w-3xl">
+            <div class="flex items-center mb-10">
+                <span class="text-2xl font-bold text-white mr-4"><span class="text-teal font-mono text-xl mr-2">02.</span>Experience</span>
+                <div class="h-[1px] bg-white/20 flex-grow max-w-xs"></div>
+            </div>
+
+            <div class="relative border-l border-white/10 ml-3 space-y-12">
+                <div class="relative pl-8">
+                    <span class="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-teal"></span>
+                    <h3 class="text-xl font-bold text-white">Administrative Intern</h3>
+                    <p class="text-teal font-mono text-sm mb-2">Guren Zeytincilik | Summers 2019 - Present</p>
+                    <ul class="list-disc list-outside ml-4 text-lightslate space-y-2">
+                        <li>Managed daily office tasks for family olive production business.</li>
+                        <li>Moved physical records to digital files to improve organization.</li>
+                        <li>Handled customer relations and supply chain lists.</li>
+                    </ul>
+                </div>
+
+                <div class="relative pl-8">
+                    <span class="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-teal"></span>
+                    <h3 class="text-xl font-bold text-white">Class President & Student Leader</h3>
+                    <p class="text-teal font-mono text-sm mb-2">Ayvalık Uğur & Anadolu Lisesi | 2021 - 2025</p>
+                    <ul class="list-disc list-outside ml-4 text-lightslate space-y-2">
+                        <li>Elected for 4 consecutive years to represent students.</li>
+                        <li>Organized inter-class tournaments and events.</li>
+                        <li>Solved problems between the administration and students.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-24">
+            <div class="flex items-center mb-12">
+                <span class="text-2xl font-bold text-white mr-4"><span class="text-teal font-mono text-xl mr-2">03.</span>Concept Projects</span>
+                <div class="h-[1px] bg-white/20 flex-grow max-w-xs"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="glass-card p-6 rounded hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex justify-between items-center mb-4">
+                        <i class="fas fa-folder text-3xl text-teal"></i>
+                        <a href="#" class="text-lightslate hover:text-teal"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-teal">Guren Online Store</h3>
+                    <p class="text-lightslate text-sm mb-4">
+                        A concept website designed for the family olive business. It lists products and tracks stock levels.
+                    </p>
+                    <div class="flex flex-wrap gap-3 text-xs font-mono text-teal mt-auto">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Inventory</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex justify-between items-center mb-4">
+                        <i class="fas fa-chart-line text-3xl text-teal"></i>
+                        <a href="#" class="text-lightslate hover:text-teal"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-teal">Trade Data Visualizer</h3>
+                    <p class="text-lightslate text-sm mb-4">
+                        A dashboard concept that shows trade data between Turkey and Italy. Used to find export opportunities.
+                    </p>
+                    <div class="flex flex-wrap gap-3 text-xs font-mono text-teal mt-auto">
+                        <span>JavaScript</span>
+                        <span>Chart.js</span>
+                        <span>Public Finance</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex justify-between items-center mb-4">
+                        <i class="fas fa-users text-3xl text-teal"></i>
+                        <a href="#" class="text-lightslate hover:text-teal"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-teal">Debate Team Manager</h3>
+                    <p class="text-lightslate text-sm mb-4">
+                        A simple tool for managing debate tournament brackets and scores. Based on my experience as District Champion.
+                    </p>
+                    <div class="flex flex-wrap gap-3 text-xs font-mono text-teal mt-auto">
+                        <span>UI Design</span>
+                        <span>Logic</span>
+                        <span>Leadership</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="py-24 text-center max-w-2xl mx-auto">
+            <p class="text-teal font-mono mb-4">04. What's Next?</p>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Get In Touch</h2>
+            <p class="text-lightslate text-lg mb-10">
+                I am currently applying to universities in Italy and looking for new opportunities. Whether you have a question or just want to say hi, my inbox is open!
+            </p>
+            <a href="mailto:saffetguren099@gmail.com" class="px-8 py-4 border border-teal text-teal rounded hover:bg-teal/10 transition-colors font-semibold text-lg inline-block">
+                Say Hello
+            </a>
+            
+            <div class="mt-20 flex justify-center space-x-8 text-2xl text-lightslate">
+                <a href="https://www.linkedin.com/in/saffet-guren/" target="_blank" class="hover:text-teal hover:-translate-y-1 transition-all"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:saffetguren099@gmail.com" class="hover:text-teal hover:-translate-y-1 transition-all"><i class="fas fa-envelope"></i></a>
+                <a href="#" class="hover:text-teal hover:-translate-y-1 transition-all"><i class="fab fa-github"></i></a>
+            </div>
+            
+            <p class="text-sm font-mono text-slate mt-10">Designed & Built by Saffet Güren</p>
+        </section>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
